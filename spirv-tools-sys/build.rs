@@ -102,8 +102,6 @@ fn main() {
     val(&mut build);
     opt(&mut build);
 
-    build.define("SPIRV_CHECK_CONTEXT", None);
-
     let target_def = match std::env::var("CARGO_CFG_TARGET_OS")
         .expect("CARGO_CFG_TARGET_OS not set")
         .as_str()
